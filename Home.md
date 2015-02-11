@@ -14,7 +14,7 @@
 1. You can never add more estimate hours than available during initial planning. During the sprint if the estimates and the work hours shows that there is room you’ll be able to add tasks.
 1. When all available hours has been used or the task selection and refinement is done. A sprint goals is written and tasks related to that goal are highlighted.
 1. Backend will communicate with rest and websocket. So the frontend can developed as native clients as well as webapps.
-1. Tasks can contain tasks that can contain tasks.
+1. Task will be able to group in multiple levels of taskholders the leafs will be tasks. This so that a function can be a taskholder, taskholder for server/client and then tasks to perform. This to simplify the progress monitoring of functions/features.
 1. A task can have dependencies to other tasks as such the binding is bidirectional so that when a task is 90% complete the depending task assignee can be informed.
 1. The task description is versioned.
 1. A task can contain comments.
